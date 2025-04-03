@@ -6,6 +6,8 @@ from moba import register_moba, MoBAConfig
 if __name__ == "__main__":
     import argparse
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", type=str, default="meta-llama/Llama-3.1-8B")
     parser.add_argument("--moba-chunk-size", type=int, default=4096)
